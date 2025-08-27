@@ -1,0 +1,17 @@
+[
+	{
+		"id" : 1,
+		"title" : "音声同期",
+		"source" : "/videos/audio_sync.mp4"
+	},
+	{
+		"id" : 2,
+		"title" : "スライドショー",
+		"source" : "/videos/slide.mp4"
+	},
+	{
+		"id" : 3,
+		"title" : "オープニング",
+		"source" : "/videos/opening.mp4"
+	}
+]
